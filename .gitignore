@@ -1,0 +1,15 @@
+# Vivado & Python Build Artifacts
+.Xil/
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.jou
+*.pb
+*.str
+*.cache/
+*.runs/
+*.gen/
+*.hw/
+*.sim/
+*.ip_user_files/
