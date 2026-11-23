@@ -1,0 +1,14 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_alu.v,1793707431,verilog,,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_uart.v,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_defines.vh,riscv_alu,,,src,,,,,
+C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_apb_top.v,1795064727,verilog,,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/tb/tb_simple_test_apb.v,,riscv_apb_top,,,src,,,,,
+C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_core_3stage.v,1793797729,verilog,,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_apb_top.v,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_defines.vh,riscv_core_3stage,,,src,,,,,
+C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_data_mem.v,1793797729,verilog,,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_core_3stage.v,,riscv_data_mem,,,src,,,,,
+C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_defines.vh,1793707420,verilog,,,,,,,,,,,,
+C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_instruction_mem.v,1793795629,verilog,,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_data_mem.v,,riscv_instruction_mem,,,src,,,,,
+C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_regfile.v,1793707441,verilog,,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_instruction_mem.v,,riscv_regfile,,,src,,,,,
+C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_string_engine.v,1793797729,verilog,,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_regfile.v,,riscv_string_engine,,,src,,,,,
+C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_uart.v,1793795629,verilog,,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_string_engine.v,,riscv_uart,,,src,,,,,
+C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/tb/tb_simple_test_apb.v,1795063320,verilog,,,C:/Users/Prem/.gemini/antigravity/scratch/riscv_3stage_apb/src/riscv_defines.vh,tb_simple_test_apb,,,src,,,,,

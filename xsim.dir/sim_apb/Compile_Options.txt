@@ -1,0 +1,1 @@
+-top "tb_simple_test_apb" -snapshot "sim_apb" -debug "typical" 
